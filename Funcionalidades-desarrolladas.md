@@ -23,7 +23,7 @@ Inventario)
 15. Animación de Bocadillo Creado, se eliminan los ingredientes del inventario, se añade el
 Bocadillo a este
 
-### Módulo añadidos:
+### Módulo mejoras, complementación y accesibilidad:
 1. Notificación de "ingredente adquirido".
 2. Incorporación de música y sonidos en el juego
 3. Menú Help (H)
