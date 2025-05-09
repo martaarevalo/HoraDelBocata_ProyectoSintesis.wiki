@@ -1,6 +1,7 @@
 Describe cómo se organiza el código y los archivos principales del proyecto:
 - Descripción breve de carpetas y archivos más relevantes
-'''
+
+``` 
 📂 juego/
 │── 📂 api/  
 │   ├── apis.php
@@ -88,4 +89,4 @@ Describe cómo se organiza el código y los archivos principales del proyecto:
 │── ranking.js
 │── styles.css
 │── README.md
-'''
+```
