@@ -1,0 +1,4 @@
+Descripción de cómo se ha probado el proyecto y qué herramientas se han utilizado para validar:
+- Tests realizados (unitarios, integración...)
+- Validaciones manuales
+- Herramientas utilizadas (Jest, Cypress, Postman...)
