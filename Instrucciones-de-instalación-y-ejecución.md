@@ -42,7 +42,6 @@ Si prefieres ejecutar el juego en tu propio equipo, sigue estos pasos:
         ```php
         if (!isset($_SERVER['HTTP_REFERER']) || strpos($_SERVER['HTTP_REFERER'], 'localhost') === false) {
         ```
-
 5. Abre el juego en tu navegador:
     ```bash
     http://localhost:8080/
