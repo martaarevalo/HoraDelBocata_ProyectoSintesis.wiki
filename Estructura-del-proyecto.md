@@ -4,7 +4,7 @@ Describe cómo se organiza el código y los archivos principales del proyecto:
 ``` 
 📂 juego/
 │
-│── 📂 api/                         # API y archivos de persistencia de datos
+│── 📂 api/                          # API y archivos de persistencia de datos
 │   ├── apis.php  
 │   ├── ranking.txt  
 │   └── time.txt  
