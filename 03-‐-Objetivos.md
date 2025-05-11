@@ -1,9 +1,3 @@
-Lista de objetivos específicos del proyecto, indicando claramente qué se quiere conseguir:
-- Objetivo 1
-- Objetivo 2
-- ...
-
-
 ## 🎯 Objetivos
 
 * Explorar y aprender nuevos frameworks y herramientas de desarrollo de videojuegos.
