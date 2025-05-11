@@ -5,9 +5,11 @@ Optamos por gráficos pixel art por la simplicidad visual y el encanto retro que
 - Para complementar el estilo visual pixel art del juego, elegimos tipografías de pixel visible que encajan con la estética retro y acogedora que queremos transmitir.
 
 - **Títulos**: utilizamos "Press Start 2P", una fuente inspirada en las tipografías clásicas de las máquinas arcade de Namco de los años 80. Su trazo grueso y bien definido le da un carácter fuerte y nostálgico, ideal para encabezados y elementos que requieren presencia y personalidad.
+
 ![image](https://github.com/user-attachments/assets/8ec19f52-6476-485b-acc7-c675ec8f82e8)
 
 - **Textos**: optamos por "Minecraft Regular", una fuente basada en la consola del juego Minecraft. Aunque mantiene la estética de píxel visible, su diseño más delgado y espaciado facilita la lectura en bloques de texto más largos, equilibrando estilo y legibilidad.
+
 ![image](https://github.com/user-attachments/assets/e25eb78c-30e3-43db-b4f9-65361046f877)
 
 
