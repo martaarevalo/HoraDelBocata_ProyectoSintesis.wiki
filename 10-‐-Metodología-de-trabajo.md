@@ -1,8 +1,3 @@
-Breve descripción de cómo se ha organizado el equipo de desarrollo:
-- Metodología (SCRUM, Kanban...)
-- Reparto de roles y tareas
-- Herramientas de gestión utilizadas (Trello, GitHub Projects...)
-
 # 📌 Metodología
 
 Para la gestión del proyecto hemos utilizado la metodología **Scrum**, que ya conocíamos por haberla utilizado durante todo el curso. Esta metodología ágil nos ha permitido dividir el trabajo en sprints, mantener un flujo de trabajo constante y revisar el avance de forma periódica.
