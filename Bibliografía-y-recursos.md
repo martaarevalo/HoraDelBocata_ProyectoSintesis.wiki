@@ -4,7 +4,7 @@
 - [Documentación oficial Phaser](https://phaser.io/tutorials/making-your-first-phaser-3-game-spanish)
 - [Última librería estable de Phaser](https://phaser.io/download/stable)
 - [Ejemplos de códigos de Phaser](https://phaser.io/examples/v3.85.0)
-- [Documentación de puesta en producción de phaser3] ([https://phaser.io/tutorials/getting-started-phaser3/#:~:text=Setting up a Dev Environment](https://phaser.io/tutorials/getting-started-phaser3/#:~:text=Setting%20up%20a%20Dev%20Environment)
+- [Documentación de puesta en producción de phaser3]([https://phaser.io/tutorials/getting-started-phaser3/#:~:text=Setting up a Dev Environment](https://phaser.io/tutorials/getting-started-phaser3/#:~:text=Setting%20up%20a%20Dev%20Environment)
 - [Documentació Api Phaser](https://docs.phaser.io/api-documentation/api-documentation)
 - [Documentación SceneManager](https://docs.phaser.io/api-documentation/class/scenes-scenemanager)
 - [Documentación Conceptos Phaser](https://docs.phaser.io/phaser/concepts/actions)
