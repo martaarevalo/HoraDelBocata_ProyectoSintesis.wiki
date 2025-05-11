@@ -46,8 +46,7 @@ Describe cómo se organiza el código y los archivos principales del proyecto:
 │   │── 📂 sounds/                  # Sonidos y música  
 │   │   ├── background_music_edit.mp3  
 │   │   ├── ending_song.mp3  
-│   │   ├── win_sound.mp3  
-│   │   └── README.md  
+│   │   └── win_sound.mp3  
 │
 │── 📂 src/                         # Código fuente del juego  
 │   │── 📂 scenes/                  # Escenas del juego  
