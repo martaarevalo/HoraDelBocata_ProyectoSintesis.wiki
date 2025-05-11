@@ -1,8 +1,4 @@
-Listado y descripción breve de todas las funcionalidades implementadas, organizadas por módulos:
-- Módulo 1: descripción
-- Módulo 2: descripción
-
-### Módulo MVP:
+### 🚀 Módulo MVP:
 - Versión mínima para que sea jugable.
 
 1. Menú Inicio con botón Play que lleva al juego
@@ -20,10 +16,10 @@ Listado y descripción breve de todas las funcionalidades implementadas, organiz
 13. Funcionalidad de que los objetos adquiridos se reflejen en el inventario (menú
 Inventario)
 14. Interacción del jugador con la cocina (E)
-15. Animación de Bocadillo Creado, se eliminan los ingredientes del inventario, se añade el
+15. Creacióon de Bocadillo, se eliminan los ingredientes del inventario, se añade el
 Bocadillo a este
 
-### Módulo mejoras, complementación y accesibilidad:
+### ⚙️ Módulo mejoras, complementación y accesibilidad:
 1. Notificación de "ingredente adquirido".
 2. Incorporación de música y sonidos en el juego
 3. Menú Help (H)
@@ -31,4 +27,4 @@ Bocadillo a este
 5. Pantalla Game Over y registro de usuario al ranking
 6. Pantalla Ranking
 7. Pantalla Introducción
-8. Movimiento del cursos en los inventarios y pantallas usando flechas y Enter
+8. Movimiento a través de las interfaces con el teclado, mejorando la accesibilidad y permitiendo el uso exclusivo del teclado, como un juego retro.
