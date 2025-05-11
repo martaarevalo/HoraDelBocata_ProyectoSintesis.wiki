@@ -107,4 +107,9 @@ Usando como referencia las texturas y objetos que ofrecía este asset pack, crea
 ![chicle_old](https://github.com/user-attachments/assets/f950a83f-7e4e-44e8-8b7a-479474c2791a)
 ![finnFront_old](https://github.com/user-attachments/assets/30800666-af39-48a3-8cd1-cae52d4e9b0b)
 ![marceline_old](https://github.com/user-attachments/assets/cb71e105-d283-4d79-bdc2-26492d562943)
-
+![mountainTP](https://github.com/user-attachments/assets/e5344167-3169-4f58-8802-bdf3ccf9e117)
+![mainMenuProvisional](https://github.com/user-attachments/assets/93070290-f5a8-45f8-89b5-f9fecf9bde5a)
+![image](https://github.com/user-attachments/assets/4fad25b5-d082-4f61-99a6-635cf4e85fb2)
+![image (1)](https://github.com/user-attachments/assets/5318841a-2869-4bd8-b1e5-e1c8238bb625)
+![image (2)](https://github.com/user-attachments/assets/c1a19f5c-d42e-4358-b527-02d923222884)
+![image (3)](https://github.com/user-attachments/assets/d087e7c5-e64a-46ff-8dd4-d348bfd27704)
