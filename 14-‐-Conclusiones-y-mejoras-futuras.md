@@ -1,5 +1,18 @@
-Reflexión sobre el desarrollo del proyecto, objetivos alcanzados y posibles mejoras para próximas
-versiones.
+## 🤔 Reflexión sobre el desarrollo del proyecto y objetivos alcanzados
+
+Desarrollar *Hora del Bocata* ha sido una experiencia intensa, creativa y muy enriquecedora. Nos propusimos como objetivo crear un videojuego con el que realmente nos sintiéramos identificadas, algo que nos motivara a lo largo de todo el proceso y que nos permitiera aprender tecnologías nuevas.
+
+A lo largo del proyecto hemos cumplido con varios de nuestros objetivos clave:
+
+- ✅ **Explorar nuevas tecnologías**: Aprendimos a utilizar **Phaser.js** desde cero, una herramienta totalmente nueva para nosotras, y conseguimos desarrollar un juego funcional con ella.
+- ✅ **Diseñar una experiencia jugable completa**: Desde el mapa interactivo hasta el sistema de inventario, los diálogos con NPCs y la cocina final, el juego tiene una estructura clara y se puede completar de principio a fin.
+- ✅ **Aplicar metodologías ágiles**: Nos organizamos utilizando **Scrum**, con sprints semanales y gestión de tareas a través de **Trello** y **Notion**, lo que nos ayudó a mantenernos organizadas y a trabajar de forma coherente.
+- ✅ **Crear un producto accesible y entendible**: Diseñamos el juego pensando en que se pudiera jugar exclusivamente con el teclado, y lo probamos con distintos perfiles de personas (con y sin experiencia en videojuegos) para comprobar su usabilidad.
+- ✅ **Capturar el espíritu de la serie**: Gracias al feedback de personas que conocen bien *Hora de Aventuras*, hemos podido asegurarnos de que el tono, los personajes y el diseño evocan fielmente el ambiente cozy, irónico y divertido de la serie.
+
+Además del aprendizaje técnico, este proyecto nos ha enseñado a **trabajar en equipo**, a comunicarnos de manera efectiva y a resolver problemas complejos juntas. Hemos aprendido a tomar decisiones de diseño, a planificar a largo plazo y a iterar constantemente.
+
+En resumen, no solo conseguimos construir un videojuego completo en el tiempo estimado, sino que también logramos que fuese **algo personal, jugable, accesible y divertido**. Nos llevamos una experiencia muy positiva y la motivación de seguir explorando diferentes tecnologías y proyectos.
 
 
 ### 🚧 Mejoras futuras
