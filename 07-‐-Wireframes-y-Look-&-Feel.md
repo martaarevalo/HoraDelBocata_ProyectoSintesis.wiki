@@ -21,6 +21,7 @@ Usando como referencia las texturas y objetos que ofrecía este asset pack, crea
 ![Sprout Lands defautlt palette snip](https://github.com/user-attachments/assets/cf407dd5-39f2-4cfc-b42d-22643375148e)
 
 
+
 ## 🖼️ Resultados
 ### Sprites Personajes
 ![assetMovimiento](https://github.com/user-attachments/assets/90b4d291-162a-44be-a12a-a8c4ce6a2ac1)
@@ -87,10 +88,23 @@ Usando como referencia las texturas y objetos que ofrecía este asset pack, crea
 ![modal](https://github.com/user-attachments/assets/6f96b2f0-08f2-4b61-9f9d-4aa8ea880018)
 ![modalAyuda](https://github.com/user-attachments/assets/bc994706-e4e4-498e-884a-c129d25b6bf7)
 ![notificacion](https://github.com/user-attachments/assets/bbbfb6bd-2122-433e-9aa0-912c2d064165)
+![help_e_black](https://github.com/user-attachments/assets/9b046675-0e6a-4500-a67f-83cb6364ef3a)
+![help_flechas_black](https://github.com/user-attachments/assets/3a990039-1ac8-48fe-8ca2-d9f737b0260d)
+![help_flechasenter_black](https://github.com/user-attachments/assets/e339c7dd-b288-4062-a255-d72f9f8a5ad3)
+![help_h_black](https://github.com/user-attachments/assets/1cb0b499-404b-47e6-88b3-dbfef820451f)
+![help_i_black](https://github.com/user-attachments/assets/167de0f7-6855-4de6-8f01-53d4e1ced4fc)
+![help_m_black](https://github.com/user-attachments/assets/75728bd6-f403-452c-81a9-8bb5c87f08ed)
+![help_p_black](https://github.com/user-attachments/assets/f48b8fe4-1bde-4e57-ba3d-2b44fe49adb2)
+![help_wasd_black](https://github.com/user-attachments/assets/3d3d3c53-6a95-4de3-aeba-867174fc60fd)
 
 
 ### Backgrounds
 ![fondohierba](https://github.com/user-attachments/assets/c23dba2a-8fd8-4b1a-b3bc-31e3cb009df1)
 ![rankingcomealong](https://github.com/user-attachments/assets/970d3cd8-7e59-47e1-b64a-d4adf4f05a42)
 
+
+## ⏳ Proceso
+![chicle_old](https://github.com/user-attachments/assets/f950a83f-7e4e-44e8-8b7a-479474c2791a)
+![finnFront_old](https://github.com/user-attachments/assets/30800666-af39-48a3-8cd1-cae52d4e9b0b)
+![marceline_old](https://github.com/user-attachments/assets/cb71e105-d283-4d79-bdc2-26492d562943)
 
