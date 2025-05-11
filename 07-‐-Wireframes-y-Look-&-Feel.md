@@ -17,9 +17,8 @@ Optamos por gráficos pixel art por la simplicidad visual y el encanto retro que
 Para no empezar completamente de cero, cogimos como assets base el pack ["Sprout Lands"](https://cupnooble.itch.io/sprout-lands-asset-pack) de [Cup Nooble](https://cupnooble.itch.io/). Escogimos este en concreto porque encajaba con el ambiente acogedor que queríamos para el juego, no sólo en las formas redonditas desenfadadas, sino también en la paleta de colores pastel que creaba una atmósfera armoniosa.
 Usando como referencia las texturas y objetos que ofrecía este asset pack, creamos nuestros propios tilesets y sprites en Photopea y PixilArt.
 
-![Sprout Lands defautlt palette snip](https://github.com/user-attachments/assets/cf407dd5-39f2-4cfc-b42d-22643375148e)
 ![Captura desde 2025-05-11 19-59-00](https://github.com/user-attachments/assets/2e893670-8fe1-4693-a47c-280ecfdcce84)
-
+![Sprout Lands defautlt palette snip](https://github.com/user-attachments/assets/cf407dd5-39f2-4cfc-b42d-22643375148e)
 
 ### Sprites Personajes
 ![assetMovimiento](https://github.com/user-attachments/assets/90b4d291-162a-44be-a12a-a8c4ce6a2ac1)
