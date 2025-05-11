@@ -4,12 +4,16 @@ Presenta los prototipos visuales iniciales y la propuesta de diseño visual del 
 
 - hablar de por qué hemos escogido estos colores y estos temas
 - hablar de la tipografia pixel y la tipografia minecraft
-![candyKingdom](https://github.com/user-attachments/assets/001ba6d2-e65e-4a7f-a4e3-59e27a22dadd)
-![cube](https://github.com/user-attachments/assets/c35cfb4d-eb88-4099-9f48-f61f0a16ffa8)
-![lake](https://github.com/user-attachments/assets/c2100881-dc9f-4b27-9c1c-933e96835292)
-![marcelineHouse](https://github.com/user-attachments/assets/5db6c1b1-9657-4ad0-afeb-b4312aedd08e)
-![mountainTP](https://github.com/user-attachments/assets/ae8c440e-112f-486c-9c5b-10fcae42a7f6)
-![portalLeft](https://github.com/user-attachments/assets/7aa50db2-280a-4d7a-82e6-63101cbb7925)
-![portalRight](https://github.com/user-attachments/assets/b392f333-d135-4077-8a2a-d3d60f80ae00)
-![treeHouse](https://github.com/user-attachments/assets/ccc260a7-b8a6-4a96-8992-d0351e1341f5)
-![trompiHouse](https://github.com/user-attachments/assets/5dc215de-676b-4d0c-85f7-f26a58796527)
+
+## Look & Feel
+Optamos por gráficos pixel art por la simplicidad visual y el encanto retro que ofrece, aportando así un tono desenfadado y ligero al juego. Además, era la opción más viable de cara a dibujar nuestros propios assets y sprites por la simpleza del estilo 16bits que no requiere de invertir mucho tiempo al tratarse de pocos píxeles.
+
+## Tipografías
+Para complementar el estilo visual pixel art del juego, elegimos tipografías de pixel visible que encajan con la estética retro y acogedora que queremos transmitir.
+Para los títulos utilizamos "Press Start 2P", una fuente inspirada en las tipografías clásicas de las máquinas arcade de Namco de los años 80. Su trazo grueso y bien definido le da un carácter fuerte y nostálgico, ideal para encabezados y elementos que requieren presencia y personalidad.
+Para los textos corrientes optamos por "Minecraft Regular", una fuente basada en la consola del juego Minecraft. Aunque mantiene la estética de píxel visible, su diseño más delgado y espaciado facilita la lectura en bloques de texto más largos, equilibrando estilo y legibilidad.
+
+## Assets
+Para no empezar completamente de cero, cogimos como assets base el pack "Sprout Lands" de Cup Nooble. Escogimos este en concreto porque encajaba con el ambiente acogedor que queríamos para el juego, no sólo en las formas redonditas desenfadadas, sino también en la paleta de colores pastel que creaba una atmósfera armoniosa.
+Usando como referencia las texturas y objetos que ofrecía este asset pack, creamos nuestros propios tilesets y sprites en Photopea y PixilArt.
+
