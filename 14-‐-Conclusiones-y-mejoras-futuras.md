@@ -21,8 +21,8 @@ Como funcionalidades deseadas a implementar nos gustaría añadir:
 
 * Menú para bajar o subir el sonido del juego
 * El sprite de jake se quede en el frame correspondiente con la última dirección tomada
-* Convertir tutorial html a scena de tutorial jugable
-* Al colisionar contra las puertas ir al mapa
+* Convertir tutorial html a escena de tutorial jugable
+* Al colisionar contra las puertas abrir el mapa
 * Añadir Login y Register en el Inicio
 * Guardado automático de las partidas del usuario registrándolo en la BBDD
 * Añadir al menú opciones la opción Logout
