@@ -1,5 +1,6 @@
-Describe cómo se organiza el código y los archivos principales del proyecto:
-- Descripción breve de carpetas y archivos más relevantes
+## 🗃️ Estructura del Proyecto
+
+A continuación, se describe cómo está organizado el código y los archivos principales del juego:
 
 ``` 
 📁 api                 # API y archivos de persistencia de datos
