@@ -18,11 +18,11 @@ Implementamos dos capas independientes de Boundaries invisibles, una para el ár
 Los menús del juego se presentan en modales HTML que reutilizan siempre los mismos div, independientemente de la escena activa. Sin embargo, los botones de estos modales dependen de la escena actual, y cada vez que se instanciaba una nueva escena, se añadían nuevos event listeners al mismo botón, provocando que se ejecutaran múltiples acciones y generando errores.
 
 **Solución**:
-Creamos una función que verifica si un botón ya tiene un event listener, y en tal caso elimina el anterior antes de asignar uno nuevo. Esta función se llama automáticamente en el método create() de cada escena a través de la clase padre BaseScene, garantizando que los botones siempre tengan un único listener activo, coherente con la lógica de la escena actual.
+Creamos una función que verifica si un botón ya tiene un event listener, y en tal caso elimina el anterior antes de asignar uno nuevo. Esta función se llama automáticamente en el método `create()` de cada escena a través de la clase padre BaseScene, garantizando que los botones siempre tengan un único listener activo, coherente con la lógica de la escena actual.
 
 ### 🕹️ Problema 4: El jugador podía moverse mientras el menú estaba abierto
 **Descripción**:
 Abrir un modal no desactivaba el control del jugador, por lo que era posible seguir moviéndose o interactuando con el juego mientras el menú estaba visible, lo cual resultaba en una experiencia confusa y generaba errores.
 
 **Solución**:
-En la clase BaseScene implementamos los métodos disableControls() y enableControls(), que permiten especificar qué teclas deben desactivarse al abrir un modal, y volver a activarlas al cerrarlo. Esto asegura que el jugador no pueda moverse mientras navega por un menú, ofreciendo una experiencia más fluida y controlada.
+En la clase BaseScene implementamos los métodos `disableControls()` y `enableControls()`, que permiten especificar qué teclas deben desactivarse al abrir un modal, y volver a activarlas al cerrarlo. Esto asegura que el jugador no pueda moverse mientras navega por un menú, ofreciendo una experiencia más fluida y controlada.
