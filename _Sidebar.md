@@ -1,1 +1,1 @@
-[Arquitectura de la aplicación] (https://github.com/casiopea512/HoraDelBocata_ProyectoSintesis/wiki/Arquitectura-de-la-aplicaci%C3%B3n)
+[Arquitectura de la aplicación](https://github.com/casiopea512/HoraDelBocata_ProyectoSintesis/wiki/Arquitectura-de-la-aplicaci%C3%B3n)
