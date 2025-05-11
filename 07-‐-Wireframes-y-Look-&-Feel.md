@@ -29,6 +29,7 @@ Usando como referencia las texturas y objetos que ofrecía este asset pack, crea
 ![prismo](https://github.com/user-attachments/assets/9c576ed2-15ae-4f60-9d27-6a64d39ec32f)
 
 
+
 ### Objetos Inventario
 ![bacon](https://github.com/user-attachments/assets/2b2b52e5-52a2-4ef1-add7-2063f6065873)
 ![bird](https://github.com/user-attachments/assets/f1cd3793-bd3a-41fc-a031-f937a94d8234)
@@ -45,8 +46,8 @@ Usando como referencia las texturas y objetos que ofrecía este asset pack, crea
 ![tomatoe](https://github.com/user-attachments/assets/8591a10c-01a1-4169-874a-6ddbfa0d0f32)
 
 
-### Objetos Escena
 
+### Objetos Escena
 ![stove](https://github.com/user-attachments/assets/048f128f-7d64-4b3c-bd3e-3fc478e6b56b)
 ![rosemaryThymePot](https://github.com/user-attachments/assets/3da715e0-9d25-4a7f-b45c-1d02f8b79d6c)
 ![fridge](https://github.com/user-attachments/assets/c0ed7648-414f-4325-a3d2-ba9b6add6922)
@@ -60,5 +61,11 @@ Usando como referencia las texturas y objetos que ofrecía este asset pack, crea
 ![birdWithoutBird](https://github.com/user-attachments/assets/4c7ef887-004d-4e2d-ba78-2201127efeb1)
 
 
-
-
+### Tilesets
+![TreeHouse_Tiles](https://github.com/user-attachments/assets/bfea0297-5eee-42e1-bb52-55474fdfa59e)
+![BubblegumLab_Tiles](https://github.com/user-attachments/assets/9727e31a-fd85-4f50-b795-6be8b7f028d3)
+![TrompiHouse_Tiles](https://github.com/user-attachments/assets/05bce4e2-64dc-4555-bc6f-7d44ae577081)
+![PrismoCube_Tiles](https://github.com/user-attachments/assets/201eb35e-de83-43b1-b562-901554ca7211)
+![MarcelineHouse_Tiles](https://github.com/user-attachments/assets/8fb71bcb-e3c3-40cd-9f32-6fc11a3609fb)
+![Lake_Tiles](https://github.com/user-attachments/assets/629c64ed-2188-4854-8a1e-cb7b883437dd)
+![MainMap_Tiles](https://github.com/user-attachments/assets/7159c77a-eb72-4f8e-87d4-5190c64909af)
