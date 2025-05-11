@@ -19,7 +19,6 @@ Usando como referencia las texturas y objetos que ofrecía este asset pack, crea
 
 
 ### Sprites Personajes
-
 ![assetMovimiento](https://github.com/user-attachments/assets/90b4d291-162a-44be-a12a-a8c4ce6a2ac1)
 ![BMOFront](https://github.com/user-attachments/assets/2c34b9bd-a423-49b2-9f6e-3b82fd343539)
 ![chicle](https://github.com/user-attachments/assets/72024e29-5a54-4064-9082-99ecac6f214b)
@@ -28,6 +27,37 @@ Usando como referencia las texturas y objetos que ofrecía este asset pack, crea
 ![marceline](https://github.com/user-attachments/assets/51160381-94fb-4002-864c-89d60a48b1b5)
 ![trompi](https://github.com/user-attachments/assets/84ebaa72-335b-47d9-a6be-61faa661df49)
 ![prismo](https://github.com/user-attachments/assets/9c576ed2-15ae-4f60-9d27-6a64d39ec32f)
+
+
+### Objetos Inventario
+![bacon](https://github.com/user-attachments/assets/2b2b52e5-52a2-4ef1-add7-2063f6065873)
+![bird](https://github.com/user-attachments/assets/f1cd3793-bd3a-41fc-a031-f937a94d8234)
+![bread](https://github.com/user-attachments/assets/ccc2a716-69d7-4e22-91f1-3804e373baff)
+![cucumber](https://github.com/user-attachments/assets/af615f12-929b-4ea5-8af8-a20518a87cf1)
+![egg](https://github.com/user-attachments/assets/f52296d2-b80f-4f88-b978-925dac544d3f)
+![lobsterSoul](https://github.com/user-attachments/assets/3e44e203-a54f-45f0-9587-4961edd6a4a2)
+![mayonnaise](https://github.com/user-attachments/assets/02f7b3a9-a3c4-4423-b2c1-10bc854ebd83)
+![onion](https://github.com/user-attachments/assets/5df62caa-d58c-4bef-a054-0384f416e795)
+![pickles](https://github.com/user-attachments/assets/c26fd385-a632-46aa-a187-5021d7ed0102)
+![rosemaryThyme](https://github.com/user-attachments/assets/025af519-b4eb-424e-b26f-c967cba4de70)
+![steak](https://github.com/user-attachments/assets/8c53e996-8cc0-4e8f-bc15-4d7db87e0aa5)
+![tears](https://github.com/user-attachments/assets/cff26c3e-e374-4984-8ed3-ed0ad8201e6e)
+![tomatoe](https://github.com/user-attachments/assets/8591a10c-01a1-4169-874a-6ddbfa0d0f32)
+
+
+### Objetos Escena
+
+![stove](https://github.com/user-attachments/assets/048f128f-7d64-4b3c-bd3e-3fc478e6b56b)
+![rosemaryThymePot](https://github.com/user-attachments/assets/3da715e0-9d25-4a7f-b45c-1d02f8b79d6c)
+![fridge](https://github.com/user-attachments/assets/c0ed7648-414f-4325-a3d2-ba9b6add6922)
+![cucumberPot](https://github.com/user-attachments/assets/359e9e03-fd60-406a-bc90-a285dd111df4)
+![cucumberPotWithoutCucumber](https://github.com/user-attachments/assets/9c38ae79-4d2a-49d8-baaa-6cad9abc9ebe)
+![nestWithEggs](https://github.com/user-attachments/assets/f611de4c-e180-46ce-aa85-513adba4c5b4)
+![nestWithoutEggs](https://github.com/user-attachments/assets/642f4393-bde4-4108-9c1b-f78bf767c9a5)
+![lobsterWatter](https://github.com/user-attachments/assets/cd9a3b87-86ac-4faf-9c1a-0c60b6fe8ffc)
+![lobsterWithoutLobster](https://github.com/user-attachments/assets/48a916d0-58f0-4afe-8877-7b9e830c84a1)
+![bird](https://github.com/user-attachments/assets/fc4f8a5b-176d-436a-8c83-8e3a59fd8e1b)
+![birdWithoutBird](https://github.com/user-attachments/assets/4c7ef887-004d-4e2d-ba78-2201127efeb1)
 
 
 
