@@ -15,8 +15,8 @@ Listado de documentación, webs y recursos consultados para la realización del 
 ## 📚 Listado de documentación, webs y recursos consultados para la realización del proyecto:
 
 ### 🌐 Enlaces oficiales
-- [https://phaser.io/tutorials/making-your-first-phaser-3-game-spanish](https://phaser.io/tutorials/making-your-first-phaser-3-game-spanish) - Documentación oficial Phaser
-- [https://docs.phaser.io/api-documentation/class/scenes-scenemanager](https://docs.phaser.io/api-documentation/class/scenes-scenemanager) - Documentación SceneManager
+- [Documentación oficial Phaser](https://phaser.io/tutorials/making-your-first-phaser-3-game-spanish) 
+- [Documentación SceneManager](https://docs.phaser.io/api-documentation/class/scenes-scenemanager)
 
 ### 🎥 Tutoriales
 - [Qué es Phaser](https://www.youtube.com/watch?v=jHTRu4iNTcA)
