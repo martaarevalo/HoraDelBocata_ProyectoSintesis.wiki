@@ -14,7 +14,7 @@ Optamos por gráficos pixel art por la simplicidad visual y el encanto retro que
 - **Textos**: optamos por "Minecraft Regular", una fuente basada en la consola del juego Minecraft. Aunque mantiene la estética de píxel visible, su diseño más delgado y espaciado facilita la lectura en bloques de texto más largos, equilibrando estilo y legibilidad.
 
 ## Assets
-Para no empezar completamente de cero, cogimos como assets base el pack "Sprout Lands" de Cup Nooble. Escogimos este en concreto porque encajaba con el ambiente acogedor que queríamos para el juego, no sólo en las formas redonditas desenfadadas, sino también en la paleta de colores pastel que creaba una atmósfera armoniosa.
+Para no empezar completamente de cero, cogimos como assets base el pack ["Sprout Lands"](https://cupnooble.itch.io/sprout-lands-asset-pack) de [Cup Nooble](https://cupnooble.itch.io/). Escogimos este en concreto porque encajaba con el ambiente acogedor que queríamos para el juego, no sólo en las formas redonditas desenfadadas, sino también en la paleta de colores pastel que creaba una atmósfera armoniosa.
 Usando como referencia las texturas y objetos que ofrecía este asset pack, creamos nuestros propios tilesets y sprites en Photopea y PixilArt.
 
 
@@ -69,3 +69,24 @@ Usando como referencia las texturas y objetos que ofrecía este asset pack, crea
 ![MarcelineHouse_Tiles](https://github.com/user-attachments/assets/8fb71bcb-e3c3-40cd-9f32-6fc11a3609fb)
 ![Lake_Tiles](https://github.com/user-attachments/assets/629c64ed-2188-4854-8a1e-cb7b883437dd)
 ![MainMap_Tiles](https://github.com/user-attachments/assets/7159c77a-eb72-4f8e-87d4-5190c64909af)
+
+
+### UI
+![cookingModal](https://github.com/user-attachments/assets/dd4b1c8b-1286-41bf-8b00-c1ff260e29d5)
+![dialog](https://github.com/user-attachments/assets/07bd13e4-606f-4e02-a2f0-ce889028a16f)
+![equis](https://github.com/user-attachments/assets/dbb3cb77-5f63-4f53-b190-486c5a122a39)
+![helpIconModal](https://github.com/user-attachments/assets/c0a13f3e-9595-4943-95b1-bce230f6e539)
+![selected](https://github.com/user-attachments/assets/73502ae7-8a73-48e3-bca7-8e9a7acdee81)
+![icono_atras](https://github.com/user-attachments/assets/7ec7a000-7a8f-480b-9e83-9bbdcaa783db)
+![icono_con_musica](https://github.com/user-attachments/assets/1837b0fe-f059-4dd5-b896-4e73d8818692)
+![icono_sin_musica](https://github.com/user-attachments/assets/248438c0-c1ab-48b2-af9d-2fc61ff4fda6)
+![modal](https://github.com/user-attachments/assets/6f96b2f0-08f2-4b61-9f9d-4aa8ea880018)
+![modalAyuda](https://github.com/user-attachments/assets/bc994706-e4e4-498e-884a-c129d25b6bf7)
+![notificacion](https://github.com/user-attachments/assets/bbbfb6bd-2122-433e-9aa0-912c2d064165)
+
+
+### Backgrounds
+![fondohierba](https://github.com/user-attachments/assets/c23dba2a-8fd8-4b1a-b3bc-31e3cb009df1)
+![rankingcomealong](https://github.com/user-attachments/assets/970d3cd8-7e59-47e1-b64a-d4adf4f05a42)
+
+
