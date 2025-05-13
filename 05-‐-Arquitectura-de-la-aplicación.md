@@ -28,17 +28,3 @@ La estructura del proyecto responde a una separación de responsabilidades:
 
 ---
 
-### 🧾 Diagramas Relevantes
-
-- **Diagrama de Componentes**  
-  Cada escena depende de un conjunto de utilidades para gestionar la interfaz (modales, inventario y ayudas) y se comunica con objetos centrales como el jugador y los NPC.
-
-- **Diagrama de Flujo de Datos**  
-  Representa la carga de assets desde la carpeta `assets` y mapas desde `src/scenes/*`, la interacción a través de eventos del teclado (definidos en `BaseScene`) y la actualización de los elementos UI (por ejemplo, mediante `helpUI` y `cookingUI`).
-
-- **Diagrama de Despliegue Físico**  
-  Se refleja en la organización de archivos: HTML y CSS sirven en el front-end, mientras que PHP y otros scripts backend (como `ranking.php` en `api/`) manejan la lógica del servidor.
-
----
-
-En resumen, la aplicación está estructurada en componentes modulares y reutilizables, donde las escenas gestionan la lógica y la presentación específica de cada entorno, mientras que los objetos de juego y funciones utilitarias aseguran la interacción y el flujo de la experiencia. La organización física del proyecto facilita la separación de recursos (HTML, CSS, JS/Phaser, assets) y permite un mantenimiento y escalabilidad eficientes.
