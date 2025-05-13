@@ -16,7 +16,7 @@
 13. Funcionalidad de que los objetos adquiridos se reflejen en el inventario (menú
 Inventario)
 14. Interacción del jugador con la cocina (E)
-15. Creacióon de Bocadillo, se eliminan los ingredientes del inventario, se añade el
+15. Creación de Bocadillo, se eliminan los ingredientes del inventario, se añade el
 Bocadillo a este
 
 ### ⚙️ Módulo mejoras, complementación y accesibilidad:
