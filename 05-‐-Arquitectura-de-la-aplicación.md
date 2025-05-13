@@ -28,3 +28,7 @@ La estructura del proyecto responde a una separación de responsabilidades:
 
 ---
 
+### 📊​ Diagramas
+![Captura desde 2025-05-13 11-59-49](https://github.com/user-attachments/assets/e8f006c6-7935-40d1-a249-d9caa638f298)
+
+
